@@ -10,6 +10,8 @@ import (
 
 func main() {
 	r := router.New()
+
+	// this project is made for educational purpose and learning only
 	
 	r.Use(middleware.Logger)
 
